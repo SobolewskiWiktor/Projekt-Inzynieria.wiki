@@ -1,32 +1,10 @@
 # Projekt inżynieria oprogramowania
 
-Zamysłem projektu jest strona internetowa do zarządzania czasem pracy oraz zadaniami pracowników 
-Do jej funkcjonalności nalerzą:
-``` 
-  - Zliczanie godziń pracowniczych wpisywanych przez użytkownika i akaceptowanych przez administratora 
+```
+Projekt przygotowany na potrzeby przedmiotu inżynieria oprogramowania realizowanego podczas studiów stacjonarnych na wydziale matematyki i informatyki.
+Jako projekt wykonujemy aplikację webową w technologiach HTML, CSS 3, JS 6. 
+Zamysł aplikacji to zliczanie godzin pracowników, przydzielania im zadań do wykonania oraz monitorowanie postępów prac w zależności od zadania / użytkownika. 
 ```
 ```
-  - Przypisywanie TODO przez administratora do pracownika 
-```
-```
-  - Przypisywanie projektu przez administratora do pracownika
-``` 
-```
-  - Oznaczanie progressu jak i statusu danego TODO w projekcie przez pracownika 
-``` 
-```
-  - Możliwość składania podstawowych podań w aplikacji 
-``` 
-```
-  - Możliwość podglądu "elektronicznych pasków"
-  ```
-
-  
-  Stack technologiczny 
-  ```
-    -SQL 
-    -HTML 5 
-    -CSS 3 
-    -Express lub php 
-    -JS ES6
+Jako bazę danych wykorzystaliśmy MYSQL. Jako język bacendowy korzystamy z JavaScripta a dokładnie z dodatku express. Ze względu na wybrany język backend korzystamy z EJS jako frameworka do HTML w celu napisania struktury strony. Sam wygląd opieramy o RWD oraz najnowsze technologie jakie daje nam CSS w wersji 3. 
 ```
